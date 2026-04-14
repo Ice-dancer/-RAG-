@@ -1,0 +1,75 @@
+2026-04-13 09:12:06,077 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-13 09:12:06,078 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 你好，你是谁
+2026-04-13 09:12:45,647 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-13 09:12:45,650 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 基于我现在的位置，应该如何保养机器人
+2026-04-13 09:12:48,919 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_location
+2026-04-13 09:12:48,919 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-13 09:12:48,920 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_location调用成功
+2026-04-13 09:12:48,990 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-13 09:12:48,991 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 杭州
+2026-04-13 09:12:52,461 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_weather
+2026-04-13 09:12:52,462 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'city': '杭州'}
+2026-04-13 09:12:52,467 - agent - INFO -middleware.py:25 -[tool monitor]工具get_weather调用成功
+2026-04-13 09:12:53,343 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-13 09:12:53,344 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 城市杭州天气为晴天,气温26摄氏度,空气湿度50%,南风1级,AQI21,最近6小时降雨概率极低
+2026-04-13 09:12:56,727 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:12:56,733 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '杭州晴天26度50%湿度环境下扫地机器人保养方法'}
+2026-04-13 09:12:58,557 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:12:59,262 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-13 09:12:59,265 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 参考资料中未提及杭州晴天26度50%湿度环境下扫地机器人的具体保养方法。
+2026-04-13 09:13:02,313 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:13:02,316 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '50%湿度环境下扫地机器人日常保养维护方法'}
+2026-04-13 09:13:05,939 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:13:07,764 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-13 09:13:07,766 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 在50%湿度环境下，扫地机器人日常保养维护方法包括：定期清理尘盒和滤网，避免潮湿导致灰尘结块；检查并清洁滚刷和边刷，防止毛发缠绕；保持充电座干燥清洁；避免长时间暴露在高湿环境中，以防内部元件受潮。
+2026-04-13 09:17:02,296 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-13 09:17:02,305 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 帮我生成报告
+2026-04-13 09:17:06,889 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_id
+2026-04-13 09:17:06,894 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-13 09:17:06,898 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_id调用成功
+2026-04-13 09:17:06,987 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-13 09:17:06,987 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 1003
+2026-04-13 09:17:10,622 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_current_month
+2026-04-13 09:17:10,622 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-13 09:17:10,626 - agent - INFO -middleware.py:25 -[tool monitor]工具get_current_month调用成功
+2026-04-13 09:17:10,772 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-13 09:17:10,773 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 2025-02
+2026-04-13 09:17:15,162 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fill_context_for_report
+2026-04-13 09:17:15,165 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-13 09:17:15,167 - agent - INFO -middleware.py:25 -[tool monitor]工具fill_context_for_report调用成功
+2026-04-13 09:17:15,657 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-13 09:17:15,659 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-13 09:17:18,903 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fetch_external_data
+2026-04-13 09:17:18,903 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'user_id': '1003', 'month': '2025-02'}
+2026-04-13 09:17:18,907 - agent - INFO -middleware.py:25 -[tool monitor]工具fetch_external_data调用成功
+2026-04-13 09:17:20,918 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-13 09:17:20,918 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:91%\\n地毯增压使用:14次/月", "耗材": "胶刷更换:剩余20天\\n尘盒容量:每日清理", "对比": "毛发处理效率前18%"}
+2026-04-13 09:17:24,181 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:17:24,184 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '宠物家庭扫地机器人保养建议 短毛地毯'}
+2026-04-13 09:17:28,837 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:17:30,809 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有11条消息。
+2026-04-13 09:17:30,812 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 针对短毛地毯的宠物家庭，扫地机器人保养建议包括：定期清理滚刷和边刷，防止宠物毛发缠绕；清空集尘盒并清洗滤网，避免异味和堵塞；检查传感器是否被毛发或灰尘覆盖，确保正常工作；建议每周至少维护一次，以维持吸力和清洁效率。
+2026-04-13 09:20:33,824 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-13 09:20:33,825 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 机器人无法遥控是怎么回事
+2026-04-13 09:20:36,127 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:20:36,128 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人无法遥控原因及解决方法'}
+2026-04-13 09:20:39,386 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:20:41,423 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-13 09:20:41,424 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 扫地机器人无法遥控的原因可能包括遥控器电池电量不足、遥控器与主机未正确配对、主机电源未开启或处于故障状态。解决方法为：更换遥控器电池、按照说明书重新配对遥控器与主机、确认主机已通电并正常启动，若问题仍存在可尝试重启设备或联系售后。
+2026-04-13 09:22:12,404 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-13 09:22:12,404 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 我家是110平米，坐标西安，应该选购什么款式的机器人
+2026-04-13 09:22:17,512 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_weather
+2026-04-13 09:22:17,512 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'city': '西安'}
+2026-04-13 09:22:17,517 - agent - INFO -middleware.py:25 -[tool monitor]工具get_weather调用成功
+2026-04-13 09:22:18,425 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-13 09:22:18,427 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 城市西安天气为晴天,气温26摄氏度,空气湿度50%,南风1级,AQI21,最近6小时降雨概率极低
+2026-04-13 09:22:20,422 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:22:20,424 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '110平米大户型扫地机器人选购指南'}
+2026-04-13 09:22:24,445 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:22:26,702 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-13 09:22:26,705 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 110平米大户型选购扫地机器人应优先考虑续航能力强（电池容量≥5200mAh）、尘盒容量大（≥600ml）、支持智能分区与地图管理、具备强吸力（≥3000Pa）和长续航（单次清扫覆盖全屋），并优选支持自动回充、断点续扫及APP远程控制功能的机型。
+2026-04-13 09:22:28,627 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-13 09:22:28,628 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '西安气候对扫地机器人使用的影响及选购建议'}
+2026-04-13 09:22:31,895 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-13 09:22:33,640 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-13 09:22:33,641 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 西安气候干燥多尘，春季多风沙，冬季寒冷，对扫地机器人使用影响主要体现在灰尘和毛发易堵塞滤网及边刷。建议选购具备大吸力、高效过滤系统（如HEPA滤网）、防缠绕边刷及耐低温电池的机型，并定期清理维护。

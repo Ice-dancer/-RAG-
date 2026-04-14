@@ -1,0 +1,218 @@
+2026-04-08 16:54:34,125 - agent - INFO -logger_handler.py:53 -信息日志
+2026-04-08 16:54:34,125 - agent - ERROR -logger_handler.py:54 -错误日志
+2026-04-08 16:54:34,125 - agent - WARNING -logger_handler.py:55 -警告日志
+2026-04-08 16:54:34,125 - agent - DEBUG -logger_handler.py:56 -调试日志
+2026-04-08 17:42:08,063 - agent - ERROR -prompt_loader.py:15 -[load_system_prompts]解析系统提示词出错,[Errno 2] No such file or directory: 'E:\\Dev\\Python\\AI大模型RAG与智能体开发—Agent项目\\prompts/main_prompt.txt'
+2026-04-08 17:42:18,133 - agent - ERROR -prompt_loader.py:15 -[load_system_prompts]解析系统提示词出错,[Errno 2] No such file or directory: 'E:\\Dev\\Python\\AI大模型RAG与智能体开发—Agent项目\\prompts/main_prompt.txt'
+2026-04-08 19:13:45,299 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:15:36,231 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:17:54,062 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:18:44,032 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:24:36,911 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:24:36,911 - agent - ERROR -vertor_store.py:102 -[加载知识库]txt加载失败:Error loading txt
+Traceback (most recent call last):
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 81, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 60, in get_file_documents
+    return txt_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 48, in txt_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-04-08 19:24:36,913 - agent - ERROR -file_handler.py:9 -[md5计算]文件pdf不存在
+2026-04-08 19:24:36,914 - agent - ERROR -vertor_store.py:102 -[加载知识库]pdf加载失败:File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 81, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 63, in get_file_documents
+    return pdf_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 45, in pdf_loader
+    return PyPDFLoader (filepath, passwd). load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-04-08 19:32:56,416 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:32:56,417 - agent - ERROR -vertor_store.py:99 -[加载知识库]txt加载失败:Error loading txt
+Traceback (most recent call last):
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 48, in txt_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-04-08 19:32:56,418 - agent - ERROR -file_handler.py:9 -[md5计算]文件pdf不存在
+2026-04-08 19:32:56,419 - agent - ERROR -vertor_store.py:99 -[加载知识库]pdf加载失败:File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 60, in get_file_documents
+    return pdf_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 45, in pdf_loader
+    return PyPDFLoader (filepath, passwd). load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-04-08 19:37:59,079 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:37:59,079 - agent - ERROR -vertor_store.py:99 -[加载知识库]txt加载失败:Error loading txt
+Traceback (most recent call last):
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 48, in txt_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-04-08 19:37:59,080 - agent - ERROR -file_handler.py:9 -[md5计算]文件pdf不存在
+2026-04-08 19:37:59,081 - agent - ERROR -vertor_store.py:99 -[加载知识库]pdf加载失败:File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 60, in get_file_documents
+    return pdf_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 45, in pdf_loader
+    return PyPDFLoader(filepath, passwd). load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-04-08 19:40:49,402 - agent - ERROR -file_handler.py:9 -[md5计算]文件txt不存在
+2026-04-08 19:40:49,403 - agent - ERROR -vertor_store.py:99 -[加载知识库]txt加载失败:Error loading txt
+Traceback (most recent call last):
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 48, in txt_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-04-08 19:40:49,404 - agent - ERROR -file_handler.py:9 -[md5计算]文件pdf不存在
+2026-04-08 19:40:49,405 - agent - ERROR -vertor_store.py:99 -[加载知识库]pdf加载失败:File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\rag\vertor_store.py", line 60, in get_file_documents
+    return pdf_loader(read_path)
+  File "E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\utils\file_handler.py", line 45, in pdf_loader
+    return PyPDFLoader(filepath, passwd). load()
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "C:\Users\27598\.conda\envs\ai-heima\lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-04-08 19:42:03,682 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫地机器人100问.pdf内容加载成功
+2026-04-08 19:42:06,639 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫地机器人100问2.txt内容加载成功
+2026-04-08 19:42:10,686 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫拖一体机器人100问.txt内容加载成功
+2026-04-08 19:42:19,706 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\故障排除.txt内容加载成功
+2026-04-08 19:42:24,378 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\维护保养.txt内容加载成功
+2026-04-08 19:42:28,709 - agent - INFO -vertor_store.py:96 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\选购指南.txt内容加载成功
+2026-04-08 19:43:01,303 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫地机器人100问.pdf内容已经存在知识库内,跳过
+2026-04-08 19:43:01,304 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫地机器人100问2.txt内容已经存在知识库内,跳过
+2026-04-08 19:43:01,304 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\扫拖一体机器人100问.txt内容已经存在知识库内,跳过
+2026-04-08 19:43:01,305 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\故障排除.txt内容已经存在知识库内,跳过
+2026-04-08 19:43:01,306 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\维护保养.txt内容已经存在知识库内,跳过
+2026-04-08 19:43:01,307 - agent - INFO -vertor_store.py:74 -[加载知识库]E:\Dev\Python\AI大模型RAG与智能体开发—Agent项目\data\选购指南.txt内容已经存在知识库内,跳过
+2026-04-08 22:50:45,739 - agent - WARNING -agent_tools.py:94 -[fetch_external_data]未能检索到用户:1001在2025-01的使用记录数据
+2026-04-08 22:57:02,507 - agent - WARNING -agent_tools.py:94 -[fetch_external_data]未能检索到用户:1001在2025-01的使用记录数据
+2026-04-08 23:45:50,598 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-08 23:45:50,598 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下如何保养
+2026-04-08 23:45:53,572 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_location
+2026-04-08 23:45:53,572 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-08 23:45:53,573 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_location调用成功
+2026-04-08 23:45:53,574 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-08 23:45:53,574 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 深圳
+2026-04-08 23:45:55,694 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_weather
+2026-04-08 23:45:55,695 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'city': '深圳'}
+2026-04-08 23:45:55,697 - agent - INFO -middleware.py:25 -[tool monitor]工具get_weather调用成功
+2026-04-08 23:45:55,697 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-08 23:45:55,698 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 城市深圳天气为晴天,气温26摄氏度,空气湿度50%,南风1级,AQI21,最近6小时降雨概率极低
+2026-04-08 23:45:59,354 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-08 23:45:59,359 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人在26摄氏度、湿度50%环境下的保养方法'}
+2026-04-08 23:46:01,164 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-08 23:46:01,165 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-08 23:46:01,165 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 参考资料中未提及扫地机器人在26摄氏度、湿度50%环境下的具体保养方法。
+2026-04-08 23:46:04,270 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-08 23:46:04,270 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人日常保养方法'}
+2026-04-08 23:46:07,878 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-08 23:46:07,879 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-08 23:46:07,879 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒，擦拭传感器和充电触点，检查并清理滤网，避免在潮湿或有水区域使用，长时间不用时断电存放。
+2026-04-08 23:48:31,867 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-08 23:48:31,868 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-08 23:48:34,598 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_id
+2026-04-08 23:48:34,598 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-08 23:48:34,600 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_id调用成功
+2026-04-08 23:48:34,601 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-08 23:48:34,601 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 1009
+2026-04-08 23:48:38,178 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_current_month
+2026-04-08 23:48:38,179 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-08 23:48:38,179 - agent - INFO -middleware.py:25 -[tool monitor]工具get_current_month调用成功
+2026-04-08 23:48:38,180 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-08 23:48:38,180 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 2025-11
+2026-04-08 23:48:40,208 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fill_context_for_report
+2026-04-08 23:48:40,208 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-08 23:48:40,209 - agent - INFO -middleware.py:25 -[tool monitor]工具fill_context_for_report调用成功
+2026-04-08 23:48:40,210 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-08 23:48:40,210 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-08 23:48:42,783 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fetch_external_data
+2026-04-08 23:48:42,783 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'user_id': '1009', 'month': '2025-11'}
+2026-04-08 23:48:42,786 - agent - INFO -middleware.py:25 -[tool monitor]工具fetch_external_data调用成功
+2026-04-08 23:48:42,787 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-08 23:48:42,787 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | {"特征": "80㎡两居 | 养宠 | 仿实木", "效率": "宠物毛发清理:91%\\n自动回充成功率:95%", "耗材": "胶刷缠绕:无\\n滤网寿命:剩余40天", "对比": "养宠家庭中清洁效率前20%"}
+2026-04-08 23:48:44,858 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-08 23:48:44,858 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '养宠家庭扫地机器人保养建议'}
+2026-04-08 23:48:47,833 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-08 23:48:47,836 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有11条消息。
+2026-04-08 23:48:47,836 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 养宠家庭使用扫地机器人需定期清理滚刷和边刷，防止宠物毛发缠绕；及时清空尘盒并清洗滤网，避免异味和细菌滋生；检查传感器是否被毛发或灰尘遮挡，确保正常导航；建议每周至少进行一次深度清洁维护。
+2026-04-08 23:48:49,960 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-08 23:48:49,961 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '仿实木地板扫地机器人使用建议'}
+2026-04-08 23:48:53,596 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-08 23:48:53,597 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有13条消息。
+2026-04-08 23:48:53,597 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 在仿实木地板上使用扫地机器人时，应选择配备软质滚刷或橡胶滚刷的机型，避免使用硬毛刷以防刮伤地板表面；确保机器人底部无尖锐异物；定期清理滚刷和边刷，防止砂砾磨损地板；建议开启防跌落和智能避障功能，减少碰撞；清洁时使用微湿拖布模块（如有），避免大量用水。

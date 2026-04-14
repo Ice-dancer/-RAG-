@@ -1,0 +1,100 @@
+2026-04-09 00:07:27,051 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 00:07:27,053 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 在我现在的位置中，机器人应该如何保养
+2026-04-09 00:07:29,804 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_location
+2026-04-09 00:07:29,806 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:07:29,810 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_location调用成功
+2026-04-09 00:07:29,813 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-09 00:07:29,814 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 深圳
+2026-04-09 00:07:34,142 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:07:34,146 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '高湿度多尘环境下扫地机器人保养方法'}
+2026-04-09 00:07:37,409 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:07:37,415 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-09 00:07:37,416 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 在高湿度多尘环境下，应定期清理扫地机器人的尘盒、滤网和滚刷，防止灰尘堆积影响性能；保持机身干燥，避免电机和电路受潮；建议每次使用后擦拭外壳，并将机器人存放在通风干燥处；若环境湿度过高，可配合使用除湿设备以延长使用寿命。
+2026-04-09 00:08:56,151 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 00:08:56,151 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 在我现在的位置中，机器人如何保养
+2026-04-09 00:09:00,863 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_location
+2026-04-09 00:09:00,865 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:09:00,867 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_location调用成功
+2026-04-09 00:09:00,873 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-09 00:09:00,874 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 深圳
+2026-04-09 00:09:03,534 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_weather
+2026-04-09 00:09:03,535 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'city': '深圳'}
+2026-04-09 00:09:03,538 - agent - INFO -middleware.py:25 -[tool monitor]工具get_weather调用成功
+2026-04-09 00:09:03,542 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-09 00:09:03,545 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 城市深圳天气为晴天,气温26摄氏度,空气湿度50%,南风1级,AQI21,最近6小时降雨概率极低
+2026-04-09 00:09:07,212 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:09:07,212 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人在湿度50%、空气质量优的南方城市如何保养'}
+2026-04-09 00:09:09,412 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:09:09,417 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-09 00:09:09,419 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 参考资料中未提及扫地机器人在湿度50%、空气质量优的南方城市的保养方法。
+2026-04-09 00:11:09,051 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 00:11:09,052 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 在我现在的位置的天气下，机器人如何保养
+2026-04-09 00:11:11,904 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_location
+2026-04-09 00:11:11,906 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:11:11,908 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_location调用成功
+2026-04-09 00:11:11,967 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-09 00:11:11,969 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 深圳
+2026-04-09 00:11:15,181 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_weather
+2026-04-09 00:11:15,184 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'city': '深圳'}
+2026-04-09 00:11:15,186 - agent - INFO -middleware.py:25 -[tool monitor]工具get_weather调用成功
+2026-04-09 00:11:15,987 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-09 00:11:15,989 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 城市深圳天气为晴天,气温26摄氏度,空气湿度50%,南风1级,AQI21,最近6小时降雨概率极低
+2026-04-09 00:11:19,544 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:11:19,546 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人在晴天中等湿度环境下的保养方法'}
+2026-04-09 00:11:21,112 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:11:21,624 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-09 00:11:21,627 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 参考资料中未提及扫地机器人在晴天中等湿度环境下的具体保养方法。
+2026-04-09 00:11:24,523 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:11:24,523 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人日常保养维护方法'}
+2026-04-09 00:11:27,269 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:11:28,405 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-09 00:11:28,406 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 定期清理尘盒、滤网和滚刷，检查并清除边刷和传感器上的缠绕物，保持充电座周围清洁，避免在潮湿或有水区域使用，定期检查电池状态并按说明书进行维护。
+2026-04-09 00:12:06,615 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 00:12:06,616 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 帮我生成使用报告
+2026-04-09 00:12:10,119 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_user_id
+2026-04-09 00:12:10,120 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:12:10,120 - agent - INFO -middleware.py:25 -[tool monitor]工具get_user_id调用成功
+2026-04-09 00:12:10,215 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有3条消息。
+2026-04-09 00:12:10,217 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 1002
+2026-04-09 00:12:12,186 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: get_current_month
+2026-04-09 00:12:12,186 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:12:12,188 - agent - INFO -middleware.py:25 -[tool monitor]工具get_current_month调用成功
+2026-04-09 00:12:12,323 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有5条消息。
+2026-04-09 00:12:12,324 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 2025-01
+2026-04-09 00:12:15,302 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fill_context_for_report
+2026-04-09 00:12:15,303 - agent - INFO -middleware.py:21 -[tool monitor]/#: {}
+2026-04-09 00:12:15,304 - agent - INFO -middleware.py:25 -[tool monitor]工具fill_context_for_report调用成功
+2026-04-09 00:12:15,737 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有7条消息。
+2026-04-09 00:12:15,738 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-09 00:12:18,882 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: fetch_external_data
+2026-04-09 00:12:18,883 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'user_id': '1002', 'month': '2025-01'}
+2026-04-09 00:12:18,887 - agent - INFO -middleware.py:25 -[tool monitor]工具fetch_external_data调用成功
+2026-04-09 00:12:20,690 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有9条消息。
+2026-04-09 00:12:20,690 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | {"特征": "70㎡公寓 | 情侣 | 瓷砖", "效率": "覆盖率:88%\\n避障失败:2次/周（电线缠绕）", "耗材": "边刷磨损:中度\\n尘盒清理:每3天", "对比": "拖地功能使用率低于同类30%"}
+2026-04-09 00:12:24,227 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:12:24,227 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '边刷磨损中度如何处理'}
+2026-04-09 00:12:26,122 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:12:26,641 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有11条消息。
+2026-04-09 00:12:26,643 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 边刷磨损中度时，建议及时更换边刷以确保清洁效果和设备正常运行。
+2026-04-09 00:12:29,084 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:12:29,085 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '拖地功能使用率低的原因和改善建议'}
+2026-04-09 00:12:32,829 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:12:34,627 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有13条消息。
+2026-04-09 00:12:34,627 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 拖地功能使用率低的原因包括：用户认为拖地效果不佳、操作繁琐、耗时较长，以及对地面清洁需求不高。改善建议包括：优化拖地模块的清洁效率和水渍控制，简化操作流程，增加智能路径规划以提升覆盖效率，并通过用户教育强调拖地功能的实际价值。
+2026-04-09 00:12:37,753 - agent - INFO -middleware.py:20 -[tool monitor]fjIR: rag_summarize
+2026-04-09 00:12:37,754 - agent - INFO -middleware.py:21 -[tool monitor]/#: {'query': '扫地机器人避障失败电线缠绕解决方案'}
+2026-04-09 00:12:41,626 - agent - INFO -middleware.py:25 -[tool monitor]工具rag_summarize调用成功
+2026-04-09 00:12:43,274 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有15条消息。
+2026-04-09 00:12:43,275 - agent - DEBUG -middleware.py:39 -[log_before_model]ToolMessage | 扫地机器人避障失败导致电线缠绕时，应立即暂停机器运行，手动清除缠绕的电线，并检查边刷、主刷及轮子是否受损；为预防此类问题，建议在清扫前收好地面电线，或使用电线收纳盒固定，同时确保机器人避障传感器清洁无遮挡。
+2026-04-09 14:07:02,910 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 14:07:02,910 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 哎
+2026-04-09 14:07:12,643 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 14:07:12,644 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 我找不到工作怎么办
+2026-04-09 14:07:38,958 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 14:07:38,959 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 你真是蠢蠢的
+2026-04-09 23:59:25,202 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 23:59:25,204 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 你是谁
+2026-04-09 23:59:35,671 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-09 23:59:35,673 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 你会什么
+2026-04-10 00:00:06,592 - agent - INFO -middleware.py:38 -[log_before_model]即将调用模型,带有1条消息。
+2026-04-10 00:00:06,594 - agent - DEBUG -middleware.py:39 -[log_before_model]HumanMessage | 我旁边有一个蠢人，问么对付他
